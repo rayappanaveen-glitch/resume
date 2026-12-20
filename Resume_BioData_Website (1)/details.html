@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Enter Details</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <h1>Enter Your Details</h1>
+    <p>Fill in the form to build your resume and bio-data</p>
+    <nav>
+      <a href="index.html">Home</a>
+      <a class="active" href="details.html">Enter Details</a>
+      <a href="resume.html">Resume</a>
+      <a href="biodata.html">Bio-Data</a>
+    </nav>
+  </header>
+  <main class="form-wrap">
+    <form id="detailsForm" class="panel">
+      <h2>Personal Information</h2>
+      <div class="form-grid">
+        <label>Full Name<input name="name" required placeholder="Enter your full name"></label>
+        <label>Phone Number<input name="phone" type="tel" placeholder="Enter phone number"></label>
+        <label>Email Address<input name="email" type="email" placeholder="Enter email"></label>
+        <label>Date of Birth<input name="dob" type="date"></label>
+        <label>Gender
+          <select name="gender"><option value="">Select</option><option>Male</option><option>Female</option><option>Other</option></select>
+        </label>
+        <label>Nationality<input name="nationality" placeholder="e.g. Indian"></label>
+        <label class="wide">Address<textarea name="address" rows="2" placeholder="Enter your address"></textarea></label>
+      </div>
+
+      <h2>Education</h2>
+      <div class="form-grid">
+        <label>Degree / Course<input name="degree" placeholder="e.g. B.E. Computer Science"></label>
+        <label>College Name<input name="college" placeholder="Enter college name"></label>
+        <label>University<input name="university" placeholder="e.g. VTU"></label>
+        <label>Graduation Year<input name="year" placeholder="e.g. 2028"></label>
+        <label class="wide">Other Education Details<textarea name="education" rows="2" placeholder="School, PUC, marks or percentage"></textarea></label>
+      </div>
+
+      <h2>Career Information</h2>
+      <div class="form-grid">
+        <label class="wide">Career Objective<textarea name="objective" rows="3" placeholder="Write a short career objective"></textarea></label>
+        <label class="wide">Skills<textarea name="skills" rows="2" placeholder="e.g. HTML, CSS, JavaScript, Communication"></textarea></label>
+        <label class="wide">Projects<textarea name="projects" rows="2" placeholder="Mention your academic or personal projects"></textarea></label>
+        <label class="wide">Hobbies<textarea name="hobbies" rows="2" placeholder="e.g. Reading, sports, music"></textarea></label>
+      </div>
+      <div class="form-actions">
+        <button type="submit">Save Details</button>
+        <button type="reset" class="secondary">Clear Form</button>
+      </div>
+      <p id="message" class="message" aria-live="polite"></p>
+    </form>
+  </main>
+  <footer>Details are saved only in this browser using local storage.</footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
